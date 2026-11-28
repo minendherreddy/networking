@@ -3,3 +3,17 @@ Network contains three catogeries of components:
   2) intermediate devices -- wireless router, wired router, firewall, multilayer switch etc etc.
   3) Network media -- LAN( large area network) , WAN( wired area network) , Wireless network.
 ISP( internet service provider) --- which provides internet to network of devices connected to it.
+ISP will be connected to home networks or office networks etc etc 
+CABLE AND DSL CONNECTIONS:   
+                       1)In cable connections our local area network(LAN) or home network will be connected to cable modem this is a special device that this will be dividing both tv signals 
+                        and internet signals separately and will be using co-axial cables which has high bandwidth
+                       2)In DSL connections if a homenetwork already has a telephone connection this dsl will be using the same connection for internet connectivity 
+                           and in this dsl(digital subscriber line) it is divided into 3 channels each channel for differnt communication 
+                        Channel	       Purpose	                        Speed
+                        Channel 1   	Voice telephone calls	      Voice communication
+                        Channel 2   	Downloading information	          Faster
+                        Channel 3	    Uploading information	      Usually slower
+In modern networks a ethernet cable will be used to connect to the home network while a coaxial cable will be used to connect the cable modem to the isp.
+There are different types of ISP connectivity options:
+     1)using DSL modem ( which uses existing telephone connection wires).
+     2) using cable modem (which uses telivison wires for the isp connectivity) which means that it will use ethernet to connect from LAN to cable modem and coaxial cable to connect from cable modem to isp.
