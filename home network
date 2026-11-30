@@ -1,0 +1,11 @@
+A home router will be having some common ports:
+                          1) WAN - wide area network =this is one of the port of the router from here it will be connected to the modem or to the internet.
+                          2) LAN - local area network = this is the another port of the router in which a ethernet cable is used to connect to our laptop or switches in our home.
+  router will also have a antenna- which uses radio waves for connecting to the devices.(helps transmitting or receiving the radio signals.)
+  WAP - wireless access point.= which will be allowing the devices to connect wirelessly.
+WLAN - wireless local area network.
+The two main ports in a router are: 1) internet port(labblled as WAN) 2) ethernet port(labelled as LAN and called as switch ports).
+
+  For LAN  there are different types of wires used those are: co-axial, fiber optic, category 5e cables.
+                      both coaxial and Cat5e will be tranfering the data as electrical signals through copper wire
+                      but fiber optic cables will be using light signals for the transmission of the data.
