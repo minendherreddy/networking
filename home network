@@ -9,3 +9,9 @@ The two main ports in a router are: 1) internet port(labblled as WAN) 2) etherne
   For LAN  there are different types of wires used those are: co-axial, fiber optic, category 5e cables.
                       both coaxial and Cat5e will be tranfering the data as electrical signals through copper wire
                       but fiber optic cables will be using light signals for the transmission of the data.
+Setting in router:
+           network mode: there are some standards to be followed by the router given by IEEE 802.11 so for this there are two modes
+             1)single mode: connecting device should also follow the same standard which is followed by  the router.(because router will only accept the fixed single standard).
+             2) mixed mode: router will allow more than 1 standard for the connecting device like 802.11g/n
+A Wi-Fi channel is essentially a portion of the radio frequency band used for wireless communication.
+SSID Broadcast: allowing nearby devices to discover the wifi when ssid broadcast is enabled.
