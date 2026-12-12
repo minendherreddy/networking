@@ -1,1 +1,26 @@
-oihojfoiafifsdf
+hello....
+MAC = media access control.
+NIC = network interface card.
+
+An Ethernet frame is a structured unit of data used at the Data Link Layer (Layer 2) of the OSI model to transfer information between devices over an Ethernet network.
+An IP packet is placed inside an Ethernet frame.
+The Ethernet frame carries the IP packet across the local Ethernet network.
+
+IP address answers:
+
+Where does this packet ultimately need to go?
+
+MAC address answers:
+
+Which device should receive this Ethernet frame on this local network link?
+
+clear explanation:
+             1) when we are going to send a message computer will be creating a packet which contains header and data( header: contains ip address of both  the source and the destination and data will be containing the actual data.)
+            2) as a packet cannot be transfered directly to a device on another network so it travels through different networking devices so this is the place where we need MAC address
+            3) Now a Ethernet Frame is created which contains :
+                                        1)ethernet header in this header it contains: the source MAC address and destination MAC address and type of network(ipv4 or ipv6) etc
+                                        2) it also contains the original ip packet 
+                                        3) ip packet is embedded in this ethernetframe and travelled across the network.
+                                        4) as we have seen in ethernet header the mac address is not the address of the destination device it is the address of the next networking device where the ethernetframe reaches so these ethernet frames will be updated in the way until the packet reach the destination.
+The process of placing one message format (the letter) inside another message format (the envelope) is called encapsulation. 
+De-encapsulation occurs when the process is reversed by the recipient and the letter is removed from the envelope
