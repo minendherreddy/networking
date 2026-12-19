@@ -1,0 +1,13 @@
+hello...
+ipv4 is 32bit in length.
+this 32bit is converted into 4octets of 8bits.
+IP Address will be having two portions: 1) network 2)host
+        network part: which is used to to which network the device belongs to.
+        host part: this is used to identify the host inside a network
+ex: ipv4: 121.32.44.2
+        - 121.32.44 = represents network part.
+        - .2 = represents the host inside the network.
+subnetmask: as the networking device need to identify which part belongs to network and which belongs to host this subnetmask is used to identify that.
+   ex subnetmask: 255.255.255.0 == this means that the first 3 octets are used for networkpart
+                                             the last octet is used for hostpart.
+ipv4: 121.32.42.3/24 = this represents that 24bits are for network and last 8 bits are for host.
