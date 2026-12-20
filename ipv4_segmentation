@@ -25,3 +25,11 @@ ex: let ipv4 of largenetwork is 192.111.0.0/16
     this can be divided into smaller subnets as:
                                           network1 - 192.111.0.0./24
                                           network2 - 192.111.1.0/24
+1. Link-Local Address
+A Link-Local address is an IP address that a device automatically assigns to itself when it cannot obtain an IP address from a DHCP server.
+- IPv4 range: 169.254.0.0 – 169.254.255.255
+- Also called APIPA (Automatic Private IP Addressing).
+
+2. Experimental Address
+Experimental addresses are IPv4 addresses reserved for research, testing and experimental purposes.
+- IPv4 range: 240.0.0.0 – 255.255.255.254
