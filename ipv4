@@ -35,3 +35,90 @@ A limited broadcast uses the following IPv4 address:
 - It sends a packet to all devices on the local network.
 - It is not forwarded by routers.
 - It is used when a device needs to communicate with all devices on its local network.
+
+
+B. Directed Broadcast
+A directed broadcast sends data to all devices in a specific destination network.
+The destination address is created by setting all host bits to 1.
+
+Example:
+Suppose the network is:
+192.168.1.0/24
+Its directed broadcast address is:
+192.168.1.255
+
+Multicast is a one-to-many communication method in which data is sent to a selected group of devices.
+IPv4 multicast address range:
+224.0.0.0 – 239.255.255.255
+
+Public IP Address
+A public IP address is an IP address that is globally routable on the internet.
+- It is used for communication over the internet.
+- It is assigned from publicly allocated address space.
+- It must be globally unique at a given time.
+- Internet service providers (ISPs) commonly provide public IP connectivity.
+
+
+Private IP Address
+A private IP address is used inside private networks such as homes, schools, colleges and offices.
+- Private IP addresses are not directly routable across the public internet.
+- They can be reused in different private networks.
+- Devices commonly use a router with NAT (Network Address Translation) to access the internet.
+
+The three private IPv4 ranges (RFC 1918):
+10.0.0.0/8
+10.0.0.0 – 10.255.255.255
+
+172.16.0.0/12
+172.16.0.0 – 172.31.255.255
+
+192.168.0.0 – 192.168.255.255
+
+Loopback Address
+A loopback address is a special IP address that allows a computer to communicate with itself.
+
+The IPv4 loopback range is:
+127.0.0.0 – 127.255.255.255
+The most commonly used loopback address is:
+127.0.0.1
+It is also called localhost.
+
+
+Classful IPv4 Addressing
+Before CIDR (Classless Inter-Domain Routing) became widely used, IPv4 addresses were divided into five classes:
+- Class A
+- Class B
+- Class C
+- Class D
+- Class E
+This system is called Classful Addressing.
+
+Class A
+1 – 126( the first octet)
+- Default subnet mask: 255.0.0.0
+- Prefix: /8
+- Network bits: 8
+- Host bits: 24
+- Designed for very large networks.
+
+Class B
+128 – 191
+- Default subnet mask: 255.255.0.0
+- Prefix: /16
+- Network bits: 16
+- Host bits: 16
+- Designed for medium-sized networks.
+
+Class C
+192 – 223
+- Default subnet mask: 255.255.255.0
+- Prefix: /24
+- Network bits: 24
+- Host bits: 8
+- Designed for small networks.
+
+Class D
+224 – 239
+- Used for multicast communication.
+- No default subnet mask.
+- Does not represent ordinary unicast host networks.
