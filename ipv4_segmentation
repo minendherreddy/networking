@@ -1,0 +1,27 @@
+hello..
+
+ARP= address resolution protocol : which is used to get MAC address of the known ip address device with the help of broadcasting.
+
+
+DHCP= dynamic host configuration portocol.
+Its job is to automatically provide network configuration to devices, such as:
+- IP address
+- Subnet mask
+- Default gateway
+- DNS server
+
+Routers do not propagate broadcasts.
+This means when a router receives a broadcast on one interface, it does not forward that broadcast through its other interfaces.
+
+The main idea is that when too many computers are connected to one large network, broadcasts can create unnecessary network traffic. We solve this by dividing the network into smaller networks called subnets.
+
+Large Broadcast Domain: A network containing many hosts in which broadcast messages reach all devices in that broadcast domain.
+
+Subnetting: The process of dividing a large network into smaller logical networks called subnets.
+Subnet: A smaller network created by dividing a larger IP network.
+Main advantage of subnetting: It reduces the size of broadcast domains and limits unnecessary broadcast traffic.
+
+ex: let ipv4 of largenetwork is 192.111.0.0/16
+    this can be divided into smaller subnets as:
+                                          network1 - 192.111.0.0./24
+                                          network2 - 192.111.1.0/24
