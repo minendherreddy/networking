@@ -11,3 +11,27 @@ subnetmask: as the networking device need to identify which part belongs to netw
    ex subnetmask: 255.255.255.0 == this means that the first 3 octets are used for networkpart
                                              the last octet is used for hostpart.
 ipv4: 121.32.42.3/24 = this represents that 24bits are for network and last 8 bits are for host.
+
+In computer networks, data can be transmitted from one device to another or to multiple devices. Based on how many devices receive the data, transmission is classified into three main types:
+1. Unicast
+2. Broadcast
+3. Multicast
+
+Unicast is a one-to-one communication method in which data is sent from one sender to one specific receiver.
+- There is one sender and one receiver.
+- Data is delivered to a specific destination IP address.
+- Other devices on the network do not receive the data as its intended destination.
+
+Broadcast is a one-to-all communication method in which a device sends data to all devices within a particular broadcast domain.
+- One sender communicates with all devices in the local broadcast domain.
+- All devices in that domain receive the broadcast frame.
+- Devices that are not interested in the message generally ignore it.
+- Routers do not normally forward IPv4 broadcasts to other networks.
+
+A. Limited Broadcast
+A limited broadcast uses the following IPv4 address:
+
+255.255.255.255
+- It sends a packet to all devices on the local network.
+- It is not forwarded by routers.
+- It is used when a device needs to communicate with all devices on its local network.
